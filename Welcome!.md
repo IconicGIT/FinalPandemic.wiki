@@ -50,6 +50,9 @@
   - Sprite Gallery
 
 - Audio
+  - Music Analysis
+  - Music Gallery
+  - Sound effects
 
 - External Links & Resources
-
+  - etc...
