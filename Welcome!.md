@@ -2,6 +2,8 @@
 
 *Final Pandemic Logo*
 
+- *May be a little description of the team*
+
 # Integrants of the team
 
 *Final Pandemic Team Photo*
@@ -22,4 +24,32 @@
 
 # About Mercs
 
+# Section Index
+
+- General Analysis
+  - Mercs description
+  - Game Story
+  - Technical aspects
+
+- Design
+  - Narrative Structure
+  - Level Analysis
+  - Gameplay and Mechanics
+  - Game Inputs (Controls)
+
+- Art
+  - General mood
+  - Concept arts
+  - Game Sprites
+  - Art analysis per levels
+  - Sprite Gallery
+
+- UI
+  - Menu workflow
+  - HUD
+  - Sprite Gallery
+
+- Audio
+
+- External Links & Resources
 
