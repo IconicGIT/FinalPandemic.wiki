@@ -1,6 +1,6 @@
 # FINAL PANEMIC – PROJECT I: MERCS
 
-*Final Pandemic Logo*![](https://drive.google.com/drive/u/0/my-drive)
+(https://drive.google.com/drive/u/0/my-drive)
 
 - *May be a little description of the team*
 
