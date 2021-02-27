@@ -2,7 +2,8 @@
 
 * Maybe a little description of the team
 
-![/Users/carlosarnaumontoriol/Documents/Carlos/Other/Projects/FinalPandemic/Logo/Logo1.png](/Users/carlosarnaumontoriol/Documents/Carlos/Other/Projects/FinalPandemic/Logo/Logo1.png)
+![](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png)
+
 # Integrants of the team
 
 *Final Pandemic Team Photo*
