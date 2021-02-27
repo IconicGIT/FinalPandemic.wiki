@@ -1,4 +1,4 @@
-1. [Welcome Page](https://github.com/IconicGIT/FinalPandemic/wiki/Welcome-Page)
+1. [Home](https://github.com/IconicGIT/FinalPandemic/wiki/Home)
 2. [General Analysis](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis)
 3. [Design](https://github.com/IconicGIT/FinalPandemic/wiki/Design)
 4. [UI](https://github.com/IconicGIT/FinalPandemic/wiki/UI)
