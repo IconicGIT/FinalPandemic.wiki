@@ -1,7 +1,6 @@
 # FINAL PANEMIC – PROJECT I: MERCS
 
-![](https://photos.google.com/u/1/photo/AF1QipMeSZzS3xxhKaOkFLARPXZZ2Y4z-CxGongna4KJ)
-- *May be a little description of the team*
+![](/Users/carlosarnaumontoriol/Documents/Carlos/Other/Projects/Final Pandemic/Logo/Logo1.png)- *May be a little description of the team*
 
 # Integrants of the team
 
