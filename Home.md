@@ -1,5 +1,4 @@
 # FINAL PANEMIC – PROJECT I: MERCS
-![Logo](/Users/carlosarnaumontoriol/Documents/Carlos/Other/Projects/Final Pandemic/Logo/Logo1.png)
 * Maybe a little description of the team
 
 # Integrants of the team
