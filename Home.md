@@ -1,4 +1,4 @@
-![](/Users/carlosarnaumontoriol/Documents/Carlos/Other/Projects/Final Pandemic/Logo)# FINAL PANEMIC – PROJECT I: MERCS
+# FINAL PANEMIC – PROJECT I: MERCS
 
 * Maybe a little description of the team
 
