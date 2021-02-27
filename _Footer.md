@@ -1,1 +1,1 @@
-FinalPandemic Project | asdasdad
+Final Pandemic Project
