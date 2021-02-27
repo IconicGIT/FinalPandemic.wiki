@@ -1,6 +1,6 @@
 # FINAL PANEMIC – PROJECT I: MERCS
 
-* May be a little description of the team
+* Maybe a little description of the team
 
 # Integrants of the team
 
