@@ -2,7 +2,7 @@
 
 * Maybe a little description of the team
 
-<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png" width=300 align=left>
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png" width=400 align=middle>
 
 # Integrants of the team
 
