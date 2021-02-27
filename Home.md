@@ -2,7 +2,7 @@
 
 * Maybe a little description of the team
 
-![](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png)
+![](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png = 250x250))
 
 # Integrants of the team
 
