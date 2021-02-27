@@ -1,5 +1,6 @@
 # FINAL PANEMIC – PROJECT I: MERCS
 
+![](https://photos.app.goo.gl/C9rGadpMBhohq6HV7)
 - *May be a little description of the team*
 
 # Integrants of the team
