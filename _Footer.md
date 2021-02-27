@@ -1,1 +1,1 @@
-> FinalPandemic Project / sands
+FinalPandemic Project | Welcome Page
