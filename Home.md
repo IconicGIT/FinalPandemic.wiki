@@ -1,4 +1,4 @@
-![]([[/Mordor/eye.jpg]])# FINAL PANEMIC – PROJECT I: MERCS
+# FINAL PANEMIC – PROJECT I: MERCS
 
 * May be a little description of the team*
 
