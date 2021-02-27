@@ -1,4 +1,4 @@
-# FINAL PANEMIC – PROJECT I: MERCS
+# FINAL PANDEMIC – PROJECT I: MERCS
 
 * Maybe a little description of the team
 
