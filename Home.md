@@ -6,7 +6,7 @@
 
 # Integrants of the team
 
-*Final Pandemic Team Photo*
+* Final Pandemic Team Photo *
 
 ## Team Roles [May change]
 
