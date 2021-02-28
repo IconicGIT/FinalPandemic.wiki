@@ -9,7 +9,7 @@
 
 3. [Technical profile](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis#technical-profile)
 
-4.
+4. [History of the game](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis#history-of-the-game)
 
 # Genre
 
