@@ -13,7 +13,7 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 - Code: **Alexandre Carreras** [ _TheGewehr_ ]:
   - Main Responsible of Final Pandemic's Mercs code.
 
-- Art/Design: **Carlos Arnau** [[carlosarnau](https://github.com/carlosarnau)]:
+- Art/Design: **Carlos Arnau** [[ _carlosarnau_ ](https://github.com/carlosarnau)]:
   - Main Responsible of Final Pandemic's Mercs art and design.
 
 - Q&A: **Pol Farreras** [ _fakefarreraspol_ ]:
