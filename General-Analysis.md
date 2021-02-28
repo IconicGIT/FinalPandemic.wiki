@@ -7,7 +7,7 @@
 
 2. [Similar games](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis#similar-games)
 
-3.
+3. [Technical profile](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis#technical-profile)
 
 4.
 
