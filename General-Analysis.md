@@ -17,5 +17,7 @@
 
 # Technical profile
 
+Mercs was originally developed to perform in the **arcade machines** in 1990. Later, in 1991, [**Sega**]() made a version for their console **Sega Genesis** (Also known as the **Mega Drive** out of E.E.U.U.). The game also was ported to multiple personal computers, such as [Amiga](), [Amstrad CPC](), [Atari ST](), [Commodore 64]() and [ZX Spectrum]()  by [U.S. Gold](). The elements described will be refered to the specified console.
+
 # History of the game
 
