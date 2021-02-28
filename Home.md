@@ -1,6 +1,6 @@
 # FINAL PANDEMIC – PROJECT I: MERCS
 
-Final Pandemic is a group of four students coursing the first year Bachelor's degree in Video Game Design and Development. The integrants of the group are Alexandre Carreras, Pol Farreras, Brandon Arandia and Carlos Arnau.
+Final Pandemic is a group of four students coursing the first year Bachelor's degree in Video Game Design and Development at UPC university. The integrants of the group are Alexandre Carreras, Pol Farreras, Brandon Arandia and Carlos Arnau.
 
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png" width=400 align=middle>
 
