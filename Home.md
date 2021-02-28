@@ -10,16 +10,16 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 
 # Team Roles [May change]
 
-- Code: **Alexandre Carreras** [ _TheGewehr_ ]:
+- Code: **Alexandre Carreras** [[ _TheGewehr_ ](https://github.com/TheGewehr)]:
   - Main Responsible of Final Pandemic's Mercs code.
 
 - Art/Design: **Carlos Arnau** [[ _carlosarnau_ ](https://github.com/carlosarnau)]:
   - Main Responsible of Final Pandemic's Mercs art and design.
 
-- Q&A: **Pol Farreras** [ _fakefarreraspol_ ]:
+- Q&A: **Pol Farreras** [[ _fakefarreraspol_ ](https://github.com/fakefarreraspol)]:
   - Main Responsible of Final Pandemic's Mercs Performance and Well functioning.
 
-- Management: **Brandon Arandia** [ _IconicGIT_ ]:
+- Management: **Brandon Arandia** [[ _IconicGIT_ ](https://github.com/IconicGIT)]:
   - Main Responsible of Final Pandemic's Mercs Team Management.
 
 # About Mercs
