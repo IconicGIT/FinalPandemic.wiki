@@ -13,58 +13,9 @@
 
 # Genre
 
-dfdsfdsfdsf
-dsfsdf
-sdf
-ds
-fsd
-fs
-f
-sf
-sdf
-sd
-ffsd
-çdf
-1. sadas
-sadasd
-sdasd
-sdasd
-asdasdsd> salads
-
-pdf
-
 # Similar games
-sfdsfsd
-f
-fsd
-fsd
-fsd
-fs
-f
-sdf
-pdf
 
 # Technical profile
-dfsdf
-dsf
-dsf
-d
-fsd
-f
-sf
-sd
 
 # History of the game
-
-
-dsf
-sf
-sd
-fsd
-fs
-fsd
-f
-sf
-sdfsdf
-
 
