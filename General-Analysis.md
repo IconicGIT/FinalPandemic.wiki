@@ -3,7 +3,6 @@
 * History of the game: Original creators, date of release, hardware, history of versions, etc.
 
 # Contents
-1. dsdasd
-
+1. 
 
 # dsdasd
