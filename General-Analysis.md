@@ -3,6 +3,6 @@
 * History of the game: Original creators, date of release, hardware, history of versions, etc.
 
 # Contents
-1. [Asdas](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis/dsdasd)
+1. [hola](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis#dsdasd)
 
 # dsdasd
