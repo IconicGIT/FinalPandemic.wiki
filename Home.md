@@ -16,7 +16,7 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 - Art/Design: **Carlos Arnau** [ _carlosarnau_ ]:
   - Main Responsible of Final Pandemic's Mercs art and design.
 
-- Q&A: **Pol Farreras** [ _farreraspol_ ]:
+- Q&A: **Pol Farreras** [ _fakefarreraspol_ ]:
   - Main Responsible of Final Pandemic's Mercs Performance and Well functioning.
 
 - Management: **Brandon Arandia** [ _IconicGIT_ ]:
