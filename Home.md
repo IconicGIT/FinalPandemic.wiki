@@ -1,14 +1,14 @@
 # FINAL PANDEMIC – PROJECT I: MERCS
 
-* Maybe a little description of the team
+Final Pandemic is a group of four students coursing the first year Bachelor's degree in Video Game Design and Development. The integrants of the group are Alexandre Carreras, Pol Farreras, Brandon Arandia and Carlos Arnau.
 
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png" width=400 align=middle>
 
 # Integrants of the team
 
-* Final Pandemic Team Photo
+> Final Pandemic Team Photo
 
-## Team Roles [May change]
+# Team Roles [May change]
 
 - Code: **Alexandre Carreras** [ _TheGewehr_ ]:
   - Main Responsible of Final Pandemic's Mercs code.
