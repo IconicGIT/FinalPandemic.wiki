@@ -3,7 +3,7 @@
 * History of the game: Original creators, date of release, hardware, history of versions, etc.
 
 # Contents
-1. [Genre](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis#dsdasd)
+1. [Genre](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis#genre)
 
 2. [Similar games](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis#similar-games)
 
