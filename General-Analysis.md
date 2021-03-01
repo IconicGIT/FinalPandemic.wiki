@@ -15,6 +15,13 @@
 Mercs is an top-down run and gun arcade game, that consists in an marked path where you are able to move freely around the four directions shooting the enemies, trying not to get reached by them.
 
 # Similar games
+Some similar games to Mercs are:
+* Game 1
+* Game 2
+* Game 3
+* ...
+
+# Market Positioning
 
 # Technical profile
 
