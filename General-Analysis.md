@@ -35,11 +35,6 @@ Some similar games to Mercs are:
 
 * Bloody Wolf
 
-<p>&nbsp;</p>
-
-* Trick Trap 1771
-
-
 # Market Positioning
 
 # Technical profile
