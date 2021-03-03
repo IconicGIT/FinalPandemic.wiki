@@ -20,15 +20,23 @@ Mercs is an top-down run and gun arcade game, that consists in an marked path wh
 # Similar games
 Some similar games to Mercs are:
 * Shock Troopers was a run and gun arcade game developed by Saurus and later launched by SNK in 1997, available for the Neo-Geo arcade platform. The game consisted in two game modes, "Lonely Wolf" which consisted in controlling only one character through the game, meanwhile in "Team Battle" you formed part of a three character gang where you were able to switch between them even in the middle of the gameplay.
-The history behind the game its was about a terrorist group named The Bloody Scorpions who had kidnapped a scientist and his granddaughter Cecilia in order to obtain a powerful drug (Alpha-301) which converts normal people into superhuman soldiers.
 
-<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_cover.jpg" width=400 align=middle>
 
-<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_in_game_screenshoot.png" width=400 align=middle>
+  The history behind the game its was about a terrorist group named The Bloody Scorpions who had kidnapped a scientist and his granddaughter Cecilia in order to obtain a powerful drug (Alpha-301) which converts normal people into superhuman soldiers.
 
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_in_game_screenshoot.png" width=400 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_cover.jpg" width=209 align=middle>
+
+<p>&nbsp;</p>
 
 * Caliber .50
+
+<p>&nbsp;</p>
+
 * Bloody Wolf
+
+<p>&nbsp;</p>
+
 * Trick Trap 1771
 
 
