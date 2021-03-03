@@ -3,7 +3,7 @@
 * Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
 
 # Contents
-1. [Workflow of menus](https://github.com/IconicGIT/FinalPandemic/wiki/UI-Analysis#work-flow-of-menus)
+1. [Workflow of menus](https://github.com/IconicGIT/FinalPandemic/wiki/UI#work-flow-of-menus)
 
 2. [HUD Analysis](https://github.com/IconicGIT/FinalPandemic/wiki/UI#hud-analysis)
 
