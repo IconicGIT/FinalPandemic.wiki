@@ -7,8 +7,7 @@
 
 2. [FX](https://github.com/IconicGIT/FinalPandemic/wiki/audio#fx)
 
-3. [Links](https://github.com/IconicGIT/FinalPandemic/wiki/audio
-#links)
+3. [Links](https://github.com/IconicGIT/FinalPandemic/wiki/audio#links)
 
 
 # Music
