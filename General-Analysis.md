@@ -39,7 +39,18 @@ Some similar games to Mercs are:
 
 # Technical profile
 
-Mercs was originally developed to perform in the **arcade machines** in 1990. Later, in 1991, [**Sega**]() made a version for their console **Sega Genesis** (Also known as the **Mega Drive** out of E.E.U.U.). The game also was ported to multiple personal computers, such as [Amiga](), [Amstrad CPC](), [Atari ST](), [Commodore 64]() and [ZX Spectrum]()  by [U.S. Gold](). The elements described will be refered to the specified console.
+Mercs was originally developed to perform in the **arcade machines** in 1990. Later, in 1991, [**Sega**](https://en.wikipedia.org/wiki/Sega) made a version for their console **Sega Genesis** (Also known as the **Mega Drive** out of E.E.U.U.). The game also was ported to multiple personal computers, such as [Amiga](https://en.wikipedia.org/wiki/Amiga), [Amstrad CPC](https://en.wikipedia.org/wiki/Amstrad_CPC), [Atari ST](https://en.wikipedia.org/wiki/Atari_ST), [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) and [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum)  by [U.S. Gold](https://en.wikipedia.org/wiki/U.S._Gold).
+
+## Sega Mega Drive
+
+For startings, the Mega Drive's main CPU consisted in a Motorola 68000 Processor (running at 7.61 MHz in [PAL](https://en.wikipedia.org/wiki/PAL_region) consoles and 7.67 MHz in [NTSC](https://en.wikipedia.org/wiki/NTSC-C) consoles), and its secondary CPU was a Zilog Z80 (running at 3.55 MHz in Pal and 3.58 MHz in NTSC), mostly used for sound processing.
+
+Respecting its memory, the CPU was capable of storaging up to 4 MB (Using the M68000 adress space). The main memory, RAM and Video RAM had 64 KB of memory each, and the Secondary RAM, as well as the Audio RAM, had 8 KB of memory each.
+
+Regarding the Displaying elements, the Mega Drive was able to display games of resolution 320×244 and 256×244 in **NTSC** and 320×224, 256×224, 320×240 and 256×240 in **PAL** using the [*Progressive Scan*](https://en.wikipedia.org/wiki/Progressive_scan) resolutions, 
+320×448 and 256×448 in **NTSC** and 320×448, 256×448, 320×480, and 256×480 in **PAL** using [*Interlaced*](https://en.wikipedia.org/wiki/Interlaced_video) resolutions. In [*Overscan*](https://en.wikipedia.org/wiki/Overscan), it can handle resolutions of 427×262 (NTSC) and 423×312 (PAL) in *Progressive scan* and 427×524 (NTSC) and 423×624 (PAL) in *Interlaced*.
+
+
 
 # History of the game
 
