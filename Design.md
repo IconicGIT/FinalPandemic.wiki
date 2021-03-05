@@ -14,6 +14,9 @@ does the game implement? What objects need to be defined, what events need to be
 4. [Controls](https://github.com/IconicGIT/FinalPandemic/wiki/design#controls)
 
 # Narrative Structure
+The players are members of Wolf Force, a team of secret mercenaries. They play as Joseph Gipson (player 1), Howard Powel (player 2) and Thomas Clarke (player 3). The objective of the team is to rescue an ex-president that has been kidnapped by rebels in Zutula, a dictatorial country in africa. The game has 7 levels in the original version. The last being a final boss where you fight against the HerculesPlein to finally save the ex-president.
+
 # Analysis of each level
+
 # Gameplay
 # Controls
