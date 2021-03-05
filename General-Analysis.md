@@ -33,8 +33,11 @@ Some similar games to Mercs are:
 
 <p>&nbsp;</p>
 
-* Caliber .50
+* Caliber .50 is a gun and run shooter arcade game developed and launched by SETA Corporation in 1989. Available to play in the Sega Genesis the player had to control a USA air force pilot who was taken as prisioner in consequence of the Vietnam war (1972).
+One of the atractiver of the game was that apart of being capable of shooting a gun and throwing granades you were able to command planes too.
 
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/caliber_50_in_game_screenshoot.png" width=200 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/caliber_50_cover.jpg" width=244 align=middle>
 <p>&nbsp;</p>
 
 * Bloody Wolf developed by Data East was a run and gun arcade game launched the year 1988 available to play in arcade marchines.
