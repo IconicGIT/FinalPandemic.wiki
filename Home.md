@@ -8,7 +8,7 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 
 > Final Pandemic Team Photo
 
-# Team Roles [May change]
+# Team Roles
 
 - Code: **Alexandre Carreras** [[ _TheGewehr_ ](https://github.com/TheGewehr)]:
   - Main Responsible of Final Pandemic's Mercs code.
@@ -23,6 +23,8 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
   - Main Responsible of Final Pandemic's Mercs Team Management.
 
 # About Mercs
+
+
 
 # Section Index
 
