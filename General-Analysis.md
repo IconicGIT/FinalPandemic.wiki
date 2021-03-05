@@ -17,6 +17,10 @@
 # Genre
 Mercs is an top-down run and gun arcade game, that consists in an marked path where you are able to move freely around the four directions shooting the enemies, trying not to get reached by their weapons.
 
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/4.jpg" width=209 align=middle>
+
+<p>&nbsp;</p>
+
 # Similar games
 Some similar games to Mercs are:
 * Shock Troopers was a run and gun arcade game developed by Saurus and later launched by SNK in 1997, available for the Neo-Geo arcade platform. The game consisted in two game modes, "Lonely Wolf" which consisted in controlling only one character through the game, meanwhile in "Team Battle" you formed part of a three character gang where you were able to switch between them even in the middle of the gameplay.
@@ -34,6 +38,8 @@ Some similar games to Mercs are:
 <p>&nbsp;</p>
 
 * Bloody Wolf
+
+<p>&nbsp;</p>
 
 # Market Positioning
 
