@@ -17,7 +17,7 @@
 # Genre
 Mercs is an top-down run and gun arcade game, that consists in an marked path where you are able to move freely around the four directions shooting the enemies, trying not to get reached by their weapons.
 
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/4.jpg" width=209 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mercs_cover.jpg" width=200 align=middle>
 
 <p>&nbsp;</p>
 
@@ -28,8 +28,8 @@ Some similar games to Mercs are:
 
   The history behind the game its was about a terrorist group named The Bloody Scorpions who had kidnapped a scientist and his granddaughter Cecilia in order to obtain a powerful drug (Alpha-301) which converts normal people into superhuman soldiers.
 
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_in_game_screenshoot.png" width=400 align=middle>
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_cover.jpg" width=209 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_in_game_screenshoot.png" width=300 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_cover.jpg" width=156 align=middle>
 
 <p>&nbsp;</p>
 
@@ -37,7 +37,13 @@ Some similar games to Mercs are:
 
 <p>&nbsp;</p>
 
-* Bloody Wolf
+* Bloody Wolf developed by Data East was a run and gun arcade game launched the year 1988 available to play in arcade marchines.
+
+
+  The narrative of the game consisted in the missions of two commanders of the Bloody Wolfs special forces called Snake and Eagle. Missions such as rescuing allies among them the same president.
+
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/bloody_wolf_in_game_screenshoot.jpg" width=300 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/bloody_wolf_cover.png" width=156 align=middle>
 
 <p>&nbsp;</p>
 
