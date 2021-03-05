@@ -86,3 +86,5 @@ The machine had a Physics Processing Unit (PPU) of 192KB VRAM plus 16 CACHE RAM.
 
 # History of the game
 
+MERCS was launched in 1990 on the arcade hardware Upright, CPS-1 in the USA and Japan (named “Senjō no Ōkami II”,  “The Battlefield Wolf”), by Sega and Capcom studios. It was also launched on consoles like the “Commodore Amiga”, “Mega Drive”, “Master System” and “Amstrad CPC” in 1991. The Mega Drive version had 2 game modes, not like other versions. The arcade mode (with the standard history) and the “Original mode” with an extension of the history.
+
