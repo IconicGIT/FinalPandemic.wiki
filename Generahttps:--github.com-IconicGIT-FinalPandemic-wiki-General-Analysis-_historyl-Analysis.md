@@ -51,11 +51,7 @@ Some similar games to Mercs are:
 
 # Technical profile
 
-Mercs was originally developed to perform in [**Capcom**](https://es.wikipedia.org/wiki/Capcom)'s **arcade machines** in 1990. Later, in 1991, [**Sega**](https://en.wikipedia.org/wiki/Sega) made a version for their console **Sega Genesis** (Also known as the **Mega Drive** out of E.E.U.U.). The game also was ported to multiple personal computers, such as [Amiga](https://en.wikipedia.org/wiki/Amiga), [Amstrad CPC](https://en.wikipedia.org/wiki/Amstrad_CPC), [Atari ST](https://en.wikipedia.org/wiki/Atari_ST), [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) and [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) by [U.S. Gold](https://en.wikipedia.org/wiki/U.S._Gold). Here we will focus in the technical aspects of the arcade version.
-
-## Arcade
-
-The arcade version was developed by Capcom to run in their [Capcom Play system board](https://en.wikipedia.org/wiki/CP_System) (Also known as the CP System), used in other famous arcade games such as [Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II) or [Strider](https://en.wikipedia.org/wiki/Strider_(1989_arcade_game))
+The arcade version of Mercs was developed by Capcom to run in their [Capcom Play system board](https://en.wikipedia.org/wiki/CP_System) (Also known as the CP System), used in other famous arcade games such as [Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II) or [Strider](https://en.wikipedia.org/wiki/Strider_(1989_arcade_game))
 
 ### Processing
 
@@ -75,16 +71,20 @@ Capcom’s Mercs arcade machine had a display raster of 384x224 with a maximum f
 
 It had a color depth of 16 bits, giving it a maximum capability of generating up to 65,536 colors, of which it was capable of displaying up to 4096 colors on the screen at once.
 
-Regarding the sprites, the machine was capable of displaying up to 256 sprites (by scanlining), of size 16x16 and 16 colors (15 visible and 1 transparent) at once.
+Regarding the sprites, the machine was capable of displaying up to 256 sprites (by using [scanline](https://en.wikipedia.org/wiki/Scan_line) technology), of size 16x16 and 16 colors (15 visible and 1 transparent) at once.
 
 It was able to display tiles of sizes 8x8, 16x16 and 32x32, also with 16 colors (15 visible and 1 transparent), out of three tile maps of sizes 512x512, 1024x1024 and 2048x2048 pixels.
 
 ### Memory
 
-The machine had a Physics Processing Unit (PPU) of 192KB VRAM plus 16 CACHE RAM. The Motorola 68K had a RAM of 64 KB plus 192 KB of VRAM (Shadow) and the Zilog Z80 had 2 KB of RAM.
+The machine had a [Physics Processing Unit (PPU)](https://en.wikipedia.org/wiki/Physics_processing_unit) of 192KB VRAM plus 16 CACHE RAM. The Motorola 68K had a RAM of 64 KB plus 192 KB of VRAM (Shadow) and the Zilog Z80 had 2 KB of RAM.
 
 
 # History of the game
 
-MERCS was launched in 1990 on the arcade hardware Upright, CPS-1 in the USA and Japan (named “Senjō no Ōkami II”,  “The Battlefield Wolf”), by Sega and Capcom studios. It was also launched on consoles like the “Commodore Amiga”, “Mega Drive”, “Master System” and “Amstrad CPC” in 1991. The Mega Drive version had 2 game modes, not like other versions. The arcade mode (with the standard history) and the “Original mode” with an extension of the history.
+Mercs is the response of *[Commando](https://en.wikipedia.org/wiki/Commando_(video_game))*, its prequel, which was a great success in the second half of 1980, in both arcade and home console versions, and influenced many titles in the market, such as [Bloody Wolf](https://en.wikipedia.org/wiki/Bloody_Wolf), or [Ikari Warriors](https://en.wikipedia.org/wiki/Ikari_Warriors).
+
+Mercs was launched in 1990 on the arcade hardware Upright, CPS-1 in the USA and Japan (named “Senjō no Ōkami II”,  “The Battlefield Wolf”), by [Sega](https://en.wikipedia.org/wiki/Sega) and Capcom studios. It was also launched on consoles like the [Commodore Amiga](https://en.wikipedia.org/wiki/Amiga), [Mega Drive](https://en.wikipedia.org/wiki/Sega_Genesis), [Master System](https://en.wikipedia.org/wiki/Master_System) and [Amstrad CPC](https://en.wikipedia.org/wiki/Amstrad_CPC) in 1991. The Mega Drive version had 2 game modes, not like other versions. The arcade mode (with the standard history) and the “Original mode” with an extension of the history.
+
+Mercs came with a lot of new features that enchanced the experience of the player. Features such as the ability to play up to 3 players at once (in the arcade version), new weapons, the ability to use vehicles such as tanks, jeeps, launches. This new release was very acclaimed for its well done graphics, which included detailed sprites for scenarios and enemies that in this new release were able to move horizontally.
 
