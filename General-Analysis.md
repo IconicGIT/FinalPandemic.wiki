@@ -55,7 +55,34 @@ Mercs was originally developed to perform in [**Capcom**](https://es.wikipedia.o
 
 ## Arcade
 
-The arcade version was developed by Capcom to run in their [Capcom Play system board](https://en.wikipedia.org/wiki/CP_System), used in other famous arcade games such as [Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II) or [Strider](https://en.wikipedia.org/wiki/Strider_(1989_arcade_game))
+The arcade version was developed by Capcom to run in their [Capcom Play system board](https://en.wikipedia.org/wiki/CP_System) (Also known as the CP System), used in other famous arcade games such as [Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II) or [Strider](https://en.wikipedia.org/wiki/Strider_(1989_arcade_game))
+
+### Processing
+
+The CP System’s CPU consisted of a Primary processor [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) (running at 10 MHz) and a secondary processor [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) (running at 3.579 MHz).
+
+### Memory
+
+The machine had a [Physics Processing Unit](https://en.wikipedia.org/wiki/Physics_processing_unit) (PPU) of 192KB VRAM plus 16 CACHE RAM. The Motorola 68K had a RAM of 64 KB plus 192 KB of VRAM (Shadow) and the Zilog Z80 had 2 KB of RAM.
+
+### Sound
+
+It used two sound chips, known as the Yamaha YM2151 (running at 3.579 MHz) and the Oki OKI6295 (running at 1 MHz).
+
+### Display
+
+Capcom’s Mercs arcade machine had a display raster of 384x224 with a maximum frame rate of approximately 60 frames per second (59.6294 Hz).
+
+It had a color depth of 16 bits, giving it a maximum capability of generating up to 65,536 colors, of which it was capable of displaying up to 4096 colors on the screen at once.
+
+Regarding the sprites, the machine was capable of displaying up to 256 sprites (by scanlining), of size 16x16 and 16 colors (15 visible and 1 transparent) at once.
+
+It was able to display tiles of sizes 8x8, 16x16 and 32x32, also with 16 colors (15 visible and 1 transparent), out of three tile maps of sizes 512x512, 1024x1024 and 2048x2048 pixels.
+
+### Memory
+
+The machine had a Physics Processing Unit (PPU) of 192KB VRAM plus 16 CACHE RAM. The Motorola 68K had a RAM of 64 KB plus 192 KB of VRAM (Shadow) and the Zilog Z80 had 2 KB of RAM.
+
 
 # History of the game
 
