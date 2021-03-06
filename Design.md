@@ -120,6 +120,27 @@ Through the game the player will be able to collect differents items that will i
 
 ### Mission 6
 
+|Enemy   |   Name   | Type | Description |
+|:--------:|:--------:|:----:|:----------
+| ![Soldier][soldier_4]| Soldier |Common | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
+|![Battle Tank][battle_tank_blue]| Battle Tank | Siege Vehicle | Carrying a Soldier at the top, it will shoot bullets in the player's direction consinuously and rockets from time to time. No rideable in this mission.|
+|![Forklift][forklift]| Forklift | Siege Vehicle | Drived by Soldiers, they will try to roll over the player.|
+| ![Armored Personnel Carrier][armored_personnel_carrier_attack_blue]|  Armored Personnel Carrier (Attack)| Personnel Carrier| This carrier will launch a missile from time to time and also will shoot at the player's position with the two Soldiers it carries at the top.|
+|![Fighter Plane][fighter_plane]| Fighter Plane| Higher Power Defense | Drived by a Soldier, they will attermpt to hurt the player using their machine guns, which only points to their front.|
+| ![Turret][turret]| Turret | Static Defense| The Turret will remain immobile whilst launching missiles at the player's position. Destroyable Structure.|
+| ![Missile Launcher][missile_launcher]| Missile Launcher| **Boss**| It has a huge amout of life. It will launch bursts of missiles that will land near the player's last position with shorts break in between, causing a lot of damage.|
+
+[soldier_4]: http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png "Soldier 4"
+[forklift]: http://www.arcadequartermaster.com/capcom/mercs/enemy_forklift.png "Forklift"
+[fighter_plane]: http://www.arcadequartermaster.com/capcom/mercs/enemy_jet.png "Fighter Plane"
+[missile_launcher]: http://www.arcadequartermaster.com/capcom/mercs/boss6.png "Missile Launcher"
+
+### The Final Mission: Rescue
+
+In the last mission, the player will have to prevent a plane from taking flight, damaging the plane whilst evading bursts of missiles coming from the plane's missile launcher.
+
+![Final Mission: Rescue](http://www.arcadequartermaster.com/capcom/mercs/mission7.png "Final Mission: Rescue")
+
 # Gameplay
 # Controls
 The controls of the arcade version of Mercs are very simple. The game allowed multiplayer up to three people using the same machine. Each player had a set of controls composed by 1 joystick with 8 directions for moving the character, 1 button to shot and 1 button to use the *Megacrush*.
