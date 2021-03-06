@@ -37,26 +37,43 @@ Through the game the player will be able to collect differents items that will i
 
 |Enemy   |   Name   | Type | Description |
 |:--------:|:--------:|:----:|:----------
-| ![Soldier][enemy_1]| Soldier|Common | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
+| ![Soldier][soldier_1]| Soldier|Common | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
 |![Boss][boss_1]| Harrier Jet | **Boss** | The Boss of the 1st mission. It will shot at player following a similar pattern to the movement of the player.|
 
-[enemy_1]:http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png "Soldier 1"
-[boss_1]:http://www.arcadequartermaster.com/capcom/mercs/boss1.png "Boss 1"
+[soldier_1]:http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png "Soldier 1"
+[boss_1]:http://www.arcadequartermaster.com/capcom/mercs/boss1.png "Harrier Jet"
 
 
 ### Mission 2
 
 |Enemy   |   Name   | Type | Description |
 |:--------:|:--------:|:----:|:----------
-| ![Soldier][enemy_1]| Soldier| Common | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
-|![Army Jeep][army_jeep]| Army Jeep| Vehicle| They carry a Soldier that will shot a bunch of bullets in the player's direction. It has more resistance against the bullets than the common soldiers. Once unoccupied, the player may ride on them.|
-|![Boss][boss_1]| Harrier Jet | **Boss** | The Boss of the 1st mission. It will shot at player following a similar pattern to the movement of the player.|
+| ![Soldier][soldier_1]|   Soldier  | Soldier | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
+|![Army Jeep][army_jeep]| Army Jeep| Personnel Carrier| They carry a Soldier that will shot a bunch of bullets in the player's direction. It has more resistance against the bullets than the common soldiers. Once unoccupied, the player may ride on them.|
+|![Guard Tower][guard_tower]| Guard Tower | High Power Defense | Two soldiers will stand at the top of the structure. It will resist a great amount of damage. The soldiers shoot independently. If the player stands in the soldier's range (from the front to 90º to the left and from front to 90º to the right) the single soldier will shoot. If the player remains in front of the struture, both soldiers will shot. Destroyable structure.|
+|![Battle Tank][battle_tank_green]| Battle Tank | Siege Vehicle | Carrying a Soldier at the top, it will shoot bullets in the player's direction consinuously and rockets from time to time. No rideable in this mission.|
+|![Bike Rider][bike_rider]| Bike Rider| Mounted Defense |The Soldier will thow bombs to the player's position. They will run away when the player approaches. The bike is not rideable.|
+|![Siege Tank][boss_2]| Siege Tank| **Boss** | It will thow flares of many sizes through its multiple flamethrowers situated at the top and in both of its sides. It also has the ability to launch two missiles from its rear at once. It will also throw small bullets to prevent the player from staying in place.|
 
 [army_jeep]: http://www.arcadequartermaster.com/capcom/mercs/enemy_jeep.png "Army Jeep"
-[boss_1]: http://www.arcadequartermaster.com/capcom/mercs/boss1.png "Boss 1"
+[guard_tower]: http://www.arcadequartermaster.com/capcom/mercs/enemy_tower.png "Guard Tower"
+[battle_tank_green]: http://www.arcadequartermaster.com/capcom/mercs/enemy_tank1.png "Green Battle Tank"
+[bike_rider]: http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png
+[boss_2]: http://www.arcadequartermaster.com/capcom/mercs/boss2.png "Siege Tank"
 
 
 ### Mission 3
+
+|Enemy   |   Name   | Type | Description |
+|:--------:|:--------:|:----:|:----------
+| ![Soldier][soldier_2]|   Soldier  | Soldier | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
+| ![Armored Personnel Carrier][armored_personnel_carrier_support]|  Armored Personnel Carrier (Support)| Personnel Carrier| This carrier will bring more Soldiers to the battle whilst firing bullets to the player's position at the same time with the two Soldiers it carries at the top.|
+| ![Armored Personnel Carrier][armored_personnel_carrier_attack]|  Armored Personnel Carrier (Attack)| Personnel Carrier| This carrier will launch a missile from time to time and also will shoot at the player's position with the two Soldiers it carries at the top.|
+
+[soldier_2]:http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png "Soldier 2"
+[armored_personnel_carrier_support]:http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png "Suppoerter Armored Personnel Carrier "
+[armored_personnel_carrier_attack]:http://www.arcadequartermaster.com/capcom/mercs/enemy_apc2.png "Missile Launcher Armored Personnel Carrier 1"
+
 ### Mission 4
 ### Mission 5
 ### Mission 6
