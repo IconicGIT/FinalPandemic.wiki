@@ -42,8 +42,15 @@ The art in at its whole is different from the previous level mostly because of t
 The art of the enemies in this level do not vary too much from the previous level. This level adds some enemies that carry the tanks and the guard towers.
 
 ## Mission 3
+In this level we appear in another pier, this time being some type of militar zone. After that, we enter into a enemy ship. There, we fight against military and the turrets of the ship.
+
+The sprites used in this level are slightly different than in the first two levels, only changing the colors from brown to grey. 
+
+In the end, we have an encounter with another militar plane, which wapons consists of a machine gun and a rocket launcher.
 
 ## Mission 4
+
+
 ## Mission 5
 ## Mission 6
 ## Ending
