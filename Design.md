@@ -18,6 +18,11 @@ The players are members of Wolf Force, a team of secret mercenaries. They play a
 
 # Analysis of each level
 
+## Mission 1
+## Mission 1
+## Mission 1
+## Mission 1
+
 # Gameplay
 # Controls
 The controls of the arcade version of Mercs are very simple. The game allowed multiplayer up to three people using the same machine. Each player had a set of controls composed by 1 joystick with 8 directions for moving the character, 1 button to shot and 1 button to use the *Megacrush*.
