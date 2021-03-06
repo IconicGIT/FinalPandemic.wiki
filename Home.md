@@ -4,9 +4,14 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png" width=400 align=middle>
 
+<p>&nbsp;</p>
+
 # Integrants of the team
 
-[sas](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/team_photo.JPG)
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/team_photo.JPG" width=550 align=middle>
+
+<p>&nbsp;</p>
+
 # Team Roles
 
 - Code: **Alexandre Carreras** [[ _TheGewehr_ ](https://github.com/TheGewehr)]:
@@ -21,9 +26,11 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 - Management: **Brandon Arandia** [[ _IconicGIT_ ](https://github.com/IconicGIT)]:
   - Main Responsible of Final Pandemic's Mercs Team Management.
 
+<p>&nbsp;</p>
+
 # About Mercs
 
-
+<p>&nbsp;</p>
 
 # Section Index
 
@@ -57,6 +64,8 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 
 - External Links & Resources
   - etc...
+
+<p>&nbsp;</p>
 
 # Navigation Bar
 
