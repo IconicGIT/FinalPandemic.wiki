@@ -66,13 +66,23 @@ Through the game the player will be able to collect differents items that will i
 
 |Enemy   |   Name   | Type | Description |
 |:--------:|:--------:|:----:|:----------
-| ![Soldier][soldier_2]|   Soldier  | Soldier | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
+| ![Soldier][soldier_2]| Soldier | Soldier | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
+| ![Cannoneer][cannoneer]| Cannoneer | Soldier | They will shoot missiles at the player's position.|
 | ![Armored Personnel Carrier][armored_personnel_carrier_support]|  Armored Personnel Carrier (Support)| Personnel Carrier| This carrier will bring more Soldiers to the battle whilst firing bullets to the player's position at the same time with the two Soldiers it carries at the top.|
 | ![Armored Personnel Carrier][armored_personnel_carrier_attack]|  Armored Personnel Carrier (Attack)| Personnel Carrier| This carrier will launch a missile from time to time and also will shoot at the player's position with the two Soldiers it carries at the top.|
+| ![Turret][turret]| Turret | Static Defense| The Turret will remain immobile whilst launching missiles at the player's position. Destroyable Structure.|
+| ![Gunner][gunner]| Gunner | Mounted Defense| The Gunner will remain immobile whilst firing lines of bullets at the player's position. The player may ride the machine at some point during the mission.|
+| ![Artillery][artillery]| Artillery| Static Defense| The  Artillery will fire two lines of bullets at the player's position every short amount of time. Destroyable structure.|
+| ![Scorpion][scorpion]| Scorpion | **Boss**| The Scorpion will shoot bullets using its machine gun whilst also launching lines of missiles in the player's direction. It moves from up to down and from left to right. It will land to bring Soldiers to the battle and fly away to return moments after and attack again.|
 
-[soldier_2]:http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png "Soldier 2"
-[armored_personnel_carrier_support]:http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png "Suppoerter Armored Personnel Carrier "
-[armored_personnel_carrier_attack]:http://www.arcadequartermaster.com/capcom/mercs/enemy_apc2.png "Missile Launcher Armored Personnel Carrier 1"
+[soldier_2]: http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png "Soldier 2"
+[cannoneer]: http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png "Cannoneer"
+[armored_personnel_carrier_support]: http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png "Suppoerter Armored Personnel Carrier "
+[armored_personnel_carrier_attack]: http://www.arcadequartermaster.com/capcom/mercs/enemy_apc2.png "Missile Launcher Armored Personnel Carrier 1"
+[turret]: http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png "Turret"
+[gunner]: http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png "Gunner"
+[artillery]: http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png "Artillery"
+[scorpion]: http://www.arcadequartermaster.com/capcom/mercs/boss3.png "Scorpion"
 
 ### Mission 4
 ### Mission 5
