@@ -85,7 +85,22 @@ Through the game the player will be able to collect differents items that will i
 [scorpion]: http://www.arcadequartermaster.com/capcom/mercs/boss3.png "Scorpion"
 
 ### Mission 4
+
+|Enemy   |   Name   | Type | Description |
+|:--------:|:--------:|:----:|:----------
+| ![Soldier][soldier_1]|   Soldier  | Soldier | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
+| ![Cannoneer][cannoneer]| Cannoneer | Soldier | They will shoot missiles at the player's position.|
+| ![Marine][marine]| Marine | Soldier | They will ambush the player underwaterwater, only to exit next to the player's position ready to attack in short distance.|
+| ![Boat Rider][boat_rider]| Boat Rider | Mounted Defense| They move fast in the water and are slightly more resistant than the Soldiers and Marines. They also have the ability to shoot two torpedoes at the player's direction. The player may be able to ride the boat at some point in the mission.|
+| ![Battleship][battleship]| Battleship | **Boss**| It will shoot bursts of bombs that will land somewhere near the player's position. Once its cannons are broken, the huge flamethower on its top will throw great flares of fire in the player's diretion.|
+
+[marine]: http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png "Marine"
+[boat_rider]: http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png "Boat Rider"
+[battleship]: http://www.arcadequartermaster.com/capcom/mercs/boss4.png "Battleship"
+
 ### Mission 5
+
+
 ### Mission 6
 
 # Gameplay
