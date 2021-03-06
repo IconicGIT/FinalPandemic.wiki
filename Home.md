@@ -6,8 +6,7 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 
 # Integrants of the team
 
-> Final Pandemic Team Photo
-
+[sas](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/team_photo.JPG)
 # Team Roles
 
 - Code: **Alexandre Carreras** [[ _TheGewehr_ ](https://github.com/TheGewehr)]:
