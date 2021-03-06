@@ -69,7 +69,7 @@ Through the game the player will be able to collect differents items that will i
 | ![Soldier][soldier_2]| Soldier | Soldier | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
 | ![Cannoneer][cannoneer]| Cannoneer | Soldier | They will shoot missiles at the player's position.|
 | ![Armored Personnel Carrier][armored_personnel_carrier_support]|  Armored Personnel Carrier (Support)| Personnel Carrier| This carrier will bring more Soldiers to the battle whilst firing bullets to the player's position at the same time with the two Soldiers it carries at the top.|
-| ![Armored Personnel Carrier][armored_personnel_carrier_attack]|  Armored Personnel Carrier (Attack)| Personnel Carrier| This carrier will launch a missile from time to time and also will shoot at the player's position with the two Soldiers it carries at the top.|
+| ![Armored Personnel Carrier][armored_personnel_carrier_attack_green]|  Armored Personnel Carrier (Attack)| Personnel Carrier| This carrier will launch a missile from time to time and also will shoot at the player's position with the two Soldiers it carries at the top.|
 | ![Turret][turret]| Turret | Static Defense| The Turret will remain immobile whilst launching missiles at the player's position. Destroyable Structure.|
 | ![Gunner][gunner]| Gunner | Mounted Defense| The Gunner will remain immobile whilst firing lines of bullets at the player's position. The player may ride the machine at some point during the mission.|
 | ![Artillery][artillery]| Artillery| Static Defense| The  Artillery will fire two lines of bullets at the player's position every short amount of time. Destroyable structure.|
@@ -78,7 +78,7 @@ Through the game the player will be able to collect differents items that will i
 [soldier_2]: http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png "Soldier 2"
 [cannoneer]: http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png "Cannoneer"
 [armored_personnel_carrier_support]: http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png "Suppoerter Armored Personnel Carrier "
-[armored_personnel_carrier_attack]: http://www.arcadequartermaster.com/capcom/mercs/enemy_apc2.png "Missile Launcher Armored Personnel Carrier 1"
+[armored_personnel_carrier_attack_green]: http://www.arcadequartermaster.com/capcom/mercs/enemy_apc2.png "Green Missile Launcher Armored Personnel Carrier"
 [turret]: http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png "Turret"
 [gunner]: http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png "Gunner"
 [artillery]: http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png "Artillery"
@@ -94,12 +94,29 @@ Through the game the player will be able to collect differents items that will i
 | ![Boat Rider][boat_rider]| Boat Rider | Mounted Defense| They move fast in the water and are slightly more resistant than the Soldiers and Marines. They also have the ability to shoot two torpedoes at the player's direction. The player may be able to ride the boat at some point in the mission.|
 | ![Battleship][battleship]| Battleship | **Boss**| It will shoot bursts of bombs that will land somewhere near the player's position. Once its cannons are broken, the huge flamethower on its top will throw great flares of fire in the player's diretion.|
 
+
 [marine]: http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png "Marine"
 [boat_rider]: http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png "Boat Rider"
 [battleship]: http://www.arcadequartermaster.com/capcom/mercs/boss4.png "Battleship"
 
 ### Mission 5
 
+|Enemy   |   Name   | Type | Description |
+|:--------:|:--------:|:----:|:----------
+| ![Soldier][soldier_3]| Soldier | Soldier | They are the most common enemies the player will fight against. They will shoot a bunch of bullets in the player's direction. They also have the ability to trow bombs.|
+|![Battle Tank][battle_tank_blue]| Battle Tank | Siege Vehicle | Carrying a Soldier at the top, it will shoot bullets in the player's direction consinuously and rockets from time to time. The player may ride the machine at some point of the mission.|
+|![Truck][truck]| Truck | Personnel Carrier | It will bring Soldiers to the battle. No rideable.|
+| ![Armored Personnel Carrier][armored_personnel_carrier_attack_blue]|  Armored Personnel Carrier (Attack)| Personnel Carrier| This carrier will launch a missile from time to time and also will shoot at the player's position with the two Soldiers it carries at the top.|
+| ![Landmine][landmine]| Landmine | Static Defense | The Landmine will explode if entering in contact with the player.|
+|![Army Jeep][army_jeep]| Army Jeep| Personnel Carrier| They carry a Soldier that will shot a bunch of bullets in the player's direction. It has more resistance against the bullets than the common soldiers. Once unoccupied, the player may ride on them.|
+|![Enemy Supply Line][enemy_supply_line]| Enemy Supply Line| **Boss**| A huge machine which weaponry consists of three large missile launchers, small guns that will prevent the player from remaining still small blue fire firethrowers and a section dedicated to launch seeker missiles at the end.|
+
+[soldier_3]: http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png "Soldier 3"
+[battle_tank_blue]: http://www.arcadequartermaster.com/capcom/mercs/enemy_tank2.png "Blue Battle Tank"
+[truck]: http://www.arcadequartermaster.com/capcom/mercs/enemy_truck.png "Truck"
+[armored_personnel_carrier_attack_blue]: http://www.arcadequartermaster.com/capcom/mercs/enemy_apc3.png "Blue Missile Launcher Armored Personnel Carrier"
+[landmine]: http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png "Landmine"
+[enemy_supply_line]: http://www.arcadequartermaster.com/capcom/mercs/boss5.png "Enemy Supply Line"
 
 ### Mission 6
 
