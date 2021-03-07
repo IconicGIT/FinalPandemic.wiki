@@ -67,6 +67,11 @@ Mega magazine cover
 
 The arcade version of Mercs was developed by Capcom to run in their [Capcom Play system board](https://en.wikipedia.org/wiki/CP_System) (Also known as the CP System), used in other famous arcade games such as [Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II) or [Strider](https://en.wikipedia.org/wiki/Strider_(1989_arcade_game))
 
+<img src="https://arcadeologia.es/img/catalogo/mercs/mercs_4.png" width=300 align=middle>
+<p>&nbsp;</p>
+
+> Mercs Arcade Machine
+
 ### Processing
 
 The CP System’s CPU consisted of a Primary processor [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) (running at 10 MHz) and a secondary processor [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) (running at 3.579 MHz).
