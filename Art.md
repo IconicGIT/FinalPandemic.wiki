@@ -43,8 +43,6 @@ A the end of the level we follow a bridge that conduces us to a small zone where
 
 The art in at its whole is different from the previous level mostly because of the difference in the enviroments, being in the jungle a bit clearer and here more dull. In both cases, the art maintains its somehow dusty essence.
 
-The art of the enemies in this level do not vary too much from the previous level. This level adds some enemies that carry the tanks and the guard towers.
-
 ## Mission 3
 In this level we appear in another pier, this time being some type of militar zone. After that, we enter into a enemy ship. There, we fight against military and the turrets of the ship.
 
