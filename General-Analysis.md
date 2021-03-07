@@ -51,9 +51,16 @@ Although after a large frustrated research in the Mercs achievements and rewards
 
 If we talk about the reviews received, magazines such as Mega and MegaTech very important at that time, gave a score of 72% and 90% to the game. 
 
+Mercs also received the Hyper Game reward given by the magazine Mega Tech. 
+
   <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/megatech_magzine_cover.jpg" width=200 align=middle>
+
+Mega Tech magazine cover
+
   <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mega_magazine_cover.jpg" width=200 align=middle>
    
+Mega magazine cover
+
 <p>&nbsp;</p>
 
 # Technical profile
@@ -86,6 +93,7 @@ It was able to display tiles of sizes 8x8, 16x16 and 32x32, also with 16 colors 
 
 The machine had a [Physics Processing Unit (PPU)](https://en.wikipedia.org/wiki/Physics_processing_unit) of 192KB VRAM plus 16 CACHE RAM. The Motorola 68K had a RAM of 64 KB plus 192 KB of VRAM (Shadow) and the Zilog Z80 had 2 KB of RAM.
 
+<p>&nbsp;</p>
 
 # History of the game
 
