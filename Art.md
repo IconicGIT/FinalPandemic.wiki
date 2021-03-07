@@ -11,11 +11,23 @@ should include all animations and be ordered correctly.
 
 3. [Level art](https://github.com/IconicGIT/FinalPandemic/wiki/art#level-art)
 
+<p>&nbsp;</p>
+
 # Mood analysis
 The art of Mercs is based in pixel graphics, using colours and shapes that are associated with war and survival. These are used to be bright and followed by the character and object design and movements, makes the look of the game very arcade.
 Also we can appreciate the use of primary colours to highlight objects from each-others and avoid the confusion between objects or not seeing the bullets shoot by the enemies.
 
+<p>&nbsp;</p>
+
 # Sprites
+## [Character Sprites](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/character_sprites.png)
+
+## [Objects and Explosions Sprites](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/explosions_and_objects_sprites.png)
+
+## [Vehicles sprites](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/vehicles_sprites.png)
+
+<p>&nbsp;</p>
+
 # Level art
 ## Beginning
 The beginning of Mercs shows the White house and a helicopter that kidnaps the ex-president. This footage has very simple elements, being the most complicated being the helicopter, due to the movement and animation, and the fountain, which only as a few sprites.
