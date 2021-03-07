@@ -48,41 +48,6 @@ We hope you will enjoy it, thanks for the support.
 
 # Section Index
 
-- General Analysis
-  - Mercs description
-  - Game Story
-  - Technical aspects
-
-- Design
-  - Narrative Structure
-  - Level Analysis
-  - Gameplay and Mechanics
-  - Game Inputs (Controls)
-
-- Art
-  - General mood
-  - Concept arts
-  - Game Sprites
-  - Art analysis per levels
-  - Sprite Gallery
-
-- UI
-  - Menu workflow
-  - HUD
-  - Sprite Gallery
-
-- Audio
-  - Music Analysis
-  - Music Gallery
-  - Sound effects
-
-- External Links & Resources
-  - etc...
-
-<p>&nbsp;</p>
-
-# Navigation Bar
-
 1. [Home](https://github.com/IconicGIT/FinalPandemic/wiki/Home)
 
 2. [General Analysis](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis)
