@@ -20,6 +20,8 @@ Also we can appreciate the use of primary colours to highlight objects from each
 
 <p>&nbsp;</p>
 
+> We could not find the sprites for all the elements in the game on the internet.
+
 # Level art
 ## Beginning
 The beginning of Mercs shows the White house and a helicopter that kidnaps the ex-president. This footage has very simple elements, being the most complicated being the helicopter, due to the movement and animation, and the fountain, which only as a few sprites.
