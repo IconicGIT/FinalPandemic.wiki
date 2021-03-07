@@ -24,10 +24,15 @@ Also we can appreciate the use of primary colours to highlight objects from each
 ## Beginning
 The beginning of Mercs shows the White house and a helicopter that kidnaps the ex-president. This footage has very simple elements, being the most complicated being the helicopter, due to the movement and animation, and the fountain, which only as a few sprites.
 
-## Mission 1
-The mission 1 takes place in the coast of what it seems to be a jungle next to a shore. The player is introduced to the field through an helicopter, from which first comes out some militars and then the player.
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Intro.png" width=720 align=middle>
 
-The first part of the level has many destroyable objects that block us the path, such as a buch of trees, wooden cabins and there is even an animation of a landslide. Deeper in the level it can be seen some trenches and destroyable boxes. In the end of the map, there is a bridge that conduces us to the final part of the level, where we have an encounter with an airplane that moves from left to right trying to reach us with its bullets.
+<p>&nbsp;</p>
+
+
+## Mission 1
+The mission 1 takes place in the coast of what it seems to be a jungle next to a shore. The first part of the level has many destroyable objects that block us the path, such as a buch of trees, wooden cabins and there is even an animation of a landslide. Deeper in the level it can be seen some trenches and destroyable boxes. In the end of the map, there is a bridge that conduces us to the final part of the level, where we have an encounter with an airplane that moves from left to right trying to reach us with its bullets.
+
+
 
 The art used for the enemies is very basic, having all of them the same texture.
 
