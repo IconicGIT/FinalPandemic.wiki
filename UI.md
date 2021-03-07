@@ -19,11 +19,11 @@ Once the game starts, a cinematic pops up explaining the history of the game and
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Intro.png" witdh= 800 align-middle>
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/intro02.png" witdh= 800 align=middle>
 
-"<p>&nbsp;</p>"
+<p>&nbsp;</p>
 The menu appears and asks you to insert a coin. If you do so the game starts. A little cinematic drops your character in the level. During the gameplay you see the Mega Crashes you have, then the life bar. You see that down the game keeps asking for a coin. At the same time at the top left you see an image of your character and how many points you have. 
-"<p>&nbsp;</p>"
+<p>&nbsp;</p>
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Gemplay01.png" witdh= 800 align=middle>
-"<p>&nbsp;</p>"
+<p>&nbsp;</p>
 If your character dies, the game stops and it asks you to insert a coin to continue. If you do not insert a coin, the screen shows you the highest score that someone has had, then a game over screen appears (redirecting you to the main menu). If you pass the level the game shows the score you had and the bonus.
 
 # UI elements spritesheet
