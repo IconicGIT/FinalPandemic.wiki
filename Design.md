@@ -18,10 +18,6 @@ The difficulty of Mercs does not increment significantly as you keep playing. Th
 ## Items
 Through the game the player will be able to collect differents items that will influenciate the way of playing. Weapons, bandages, power-ups and extra point elements are avaible. These items will be secretly hidden, commonly in wooden boxes scattered across the  map.
 
-<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mercs_design_items.jpg" width=1200 align=middle>
-<p>&nbsp;</p>
-
-
 |Item  |   Name   | Type | Description |
 |:--------:|:--------:|:----:|:----------
 | ![Power-Up][power_up]| Power-Up| Consumable | Increases the range of the weapon until a maximum of 10 levels.|
@@ -136,7 +132,7 @@ Through the game the player will be able to collect differents items that will i
 | ![Armored Personnel Carrier][armored_personnel_carrier_attack_blue]|  Armored Personnel Carrier (Attack)| Personnel Carrier| This carrier will launch a missile from time to time and also will shoot at the player's position with the two Soldiers it carries at the top.|
 | ![Landmine][landmine]| Landmine | Static Defense | The Landmine will explode if entering in contact with the player.|
 |![Army Jeep][army_jeep]| Army Jeep| Personnel Carrier| They carry a Soldier that will shot a bunch of bullets in the player's direction. It has more resistance against the bullets than the common soldiers. Once unoccupied, the player may ride on them.|
-|![Enemy Supply Line][enemy_supply_line]| Enemy Supply Line| **Boss**| A huge machine which weaponry consists of three large missile launchers, small guns that will prevent the player from remaining still small blue fire firethrowers and a section dedicated to launch seeker missiles at the end.|
+|![Enemy Supply Line][enemy_supply_line]| Enemy Supply Line| **Boss**| A huge machine which weaponry consists of three large missile launchers, small guns that will prevent the player from remaining still, small blue fire firethrowers and a section dedicated to launch seeker missiles at the end.|
 
 [soldier_3]: http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png "Soldier 3"
 [battle_tank_blue]: http://www.arcadequartermaster.com/capcom/mercs/enemy_tank2.png "Blue Battle Tank"
@@ -164,13 +160,15 @@ Through the game the player will be able to collect differents items that will i
 
 ### The Final Mission: Rescue
 
-In the last mission, the player will have to prevent a plane from taking flight, damaging the plane whilst evading bursts of missiles coming from the plane's missile launcher.
+In the last mission, the player will have to prevent a plane from taking flight, damaging the plane whilst evading bursts of missiles coming from the plane's missile launchers.
 
 ![Final Mission: Rescue](http://www.arcadequartermaster.com/capcom/mercs/mission7.png "Final Mission: Rescue")
 
 
 > **Note**: In mission 6 the Battle Tank and Armored Personnel Carrier sprites are in color grey, but we could not find images of them. However, this does not affect any other aspect other than the color.
 # Gameplay
+
+
 # Controls
 The controls of the arcade version of Mercs are very simple. The game allowed multiplayer up to three people using the same machine. Each player had a set of controls composed by 1 joystick with 8 directions for moving the character, 1 button to shot and 1 button to use the *Megacrush*.
 
