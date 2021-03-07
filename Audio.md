@@ -46,10 +46,23 @@
 - [Gun Shot 11](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot11.wav)
 - [Gun Shot 12](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot12.wav)
 
+- [Explosion 1](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/Explosion01.wav)
+- [Explosion 2](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/Explosion02.wav)
+- [Explosion 3](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/Explosion03.wav)
+- [Explosion 4](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/Explosion04.wav)
+- [Explosion 5](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/Explosion05.wav)
+- [Explosion 6](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/Explosion06.wav)
 
 
 ### Collecting Items/Powerups or others
-
+- [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/item.wav)
+- [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/item%20(2).wav)
+- [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/item%20(3).wav)
+- [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/Item%20(4).wav)
+- [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/22.wav)
+- [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/23.wav)
+- [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/25.wav)
+- [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/29.wav)
 ### Deaths
 
 # Links
