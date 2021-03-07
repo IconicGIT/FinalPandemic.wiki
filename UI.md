@@ -27,3 +27,5 @@ The menu appears and asks you to insert a coin. If you do so the game starts. A 
 If your character dies, the game stops and it asks you to insert a coin to continue. If you do not insert a coin, the screen shows you the highest score that someone has had, then a game over screen appears (redirecting you to the main menu). If you pass the level the game shows the score you had and the bonus.
 
 # UI elements spritesheet
+
+> We could not find spritesheets of the UI elements on the internet.
