@@ -24,7 +24,7 @@ Also we can appreciate the use of primary colours to highlight objects from each
 
 ## [Objects and Explosions Sprites](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/explosions_and_objects_sprites.png)
 
-## [Vehicles sprites](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/vehicles_sprites.png)
+## [Vehicles Sprites](https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/vehicles_sprites.png)
 
 <p>&nbsp;</p>
 
