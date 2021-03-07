@@ -1,9 +1,3 @@
-* Narrative structure: Description of the background storyline for the game
-* Analysis of each level: difficulty, items / power-ups / enemies / bosses. Collision layout.
-* Gameplay: Describe the mechanics of how the player actually plays the game. What rules
-does the game implement? What objects need to be defined, what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc.
-* Controls: Describe the user controls and how these relate to user actions (keyboard/mouse/gamepad)
-
 # Contents
 1. [Narrative Structure](https://github.com/IconicGIT/FinalPandemic/wiki/design#narrative-structure)
 
@@ -176,15 +170,6 @@ In the last mission, the player will have to prevent a plane from taking flight,
 
 
 > **Note**: In mission 6 the Battle Tank and Armored Personnel Carrier sprites are in color grey, but we could not find images of them. However, this does not affect any other aspect other than the color.
-
-## Collision layout
-
-In this footage, although is from the Mega Drive port of Mercs, it can be seen the sprites boundaries of all the elements in the scree, from enemies, to bosses, to crates. 
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=UCN51zG-3po
-" target="_blank"><img src="http://img.youtube.com/vi/UCN51zG-3po/0.jpg" 
-alt="Mercs Mega Drive Sprite Boundaries" width="480" height="320" border="100" /></a>
-
 # Gameplay
 # Controls
 The controls of the arcade version of Mercs are very simple. The game allowed multiplayer up to three people using the same machine. Each player had a set of controls composed by 1 joystick with 8 directions for moving the character, 1 button to shot and 1 button to use the *Megacrush*.
