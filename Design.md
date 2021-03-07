@@ -35,6 +35,8 @@ Through the game the player will be able to collect differents items that will i
 | ![Medicine][medicine]| Medicine | Vitality restorer | Upon consuming, restores the full life of the player.|
 | ![Crate][crate]| Crate| Destroyable Object| The items will be contained in these objects across the map.|
 
+> All the *score* items will recover partially the life bar of the player.
+
 [power_up]: http://www.arcadequartermaster.com/capcom/mercs/item_pow.png "Power-Up"
 [megacrush]: http://www.arcadequartermaster.com/capcom/mercs/item_mega.png "Megacrush"
 [assault_rifle]: http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png "Assault Rifle"
@@ -166,8 +168,44 @@ In the last mission, the player will have to prevent a plane from taking flight,
 
 
 > **Note**: In mission 6 the Battle Tank and Armored Personnel Carrier sprites are in color grey, but we could not find images of them. However, this does not affect any other aspect other than the color.
+
 # Gameplay
 
+### General
+The way of playing Mercs is not very complicated. The game puts the player in the middle of the field and some time later enemies start to appear. The player must think strategically to positionate themselves in such a way that they can evade the bullets and at the same time align with the enemies to fire their weapon and neutralize them.
+
+Each mission is expected to be completed (boss included, except in mission 5) within a period of time ( usually between 200 and 300 seconds). If not, the current game ends with the player losing.
+
+The main objective is to finish the missions, and in the end, rescue the ex-president, but because it is an arcade, the objective in its whole is to accumulate the highest score among all the previous players.
+
+### Player movement
+The  way the player behaves is completely given by the controls the game has. The player can only move in 8 direcions (up, down, right and left with its combinations), and can shoot using the left button.
+
+One curiosity about the player movement is that it usually remains between slightly lower than half of the screen height (from the bottom) and the true bottom of the screen. The camera moves foward (up of the screen) when the player also does so, but the peculiarity is that it cannot move down, so if the player forgets to get an item and moves foward, it cannot return to pick it up again. The horizontal movement is free at the player's will.
+
+### Enemies
+
+The way the game introdues the enemy is by making them appear outside the screen and then making them walk in the player's direction. Soldiers will never stop coming, and is the player's responsability to move fowards evading and neutralizing the enemies they need to. At some point, vehicles such tanks or armored carriers will enter the screen, those will not appear again unless the player keeps going foward in the mission.
+
+The encounters against the bosses are usualy alone with the player. No soldiers will enter the screen more than those that were in that place when the boss appeared. Depending on the boss, it may bring allies to the battle, usually Soldiers. Once the boss is defeated, the mission will be completed automatically.
+
+### Items
+
+The items will usually appear after destroying crates that are distributed across each map. The items, while staying in the floor, will flash every short period of time to make the player aware of them. Once adquired, most of the items will take effect instantly (healing the player, changing their weapon or adquiring points), exceptuating the Megacrush, that will only add the amount the player had previously, only to be used when the player decides to do so.
+
+#### Weapons
+
+At the beginning of each mission, the player will appear with the assault rifle, and will only change their weapon finding other weapons in the battlefield.
+
+### Score
+
+As every arcade does, the objective in its whole is to get the maximum score in the game. To achieve this goal, the player will accumulate score as they play defeating enemies and collecting *score* items (medals, food, etc.), and at the end of each mission, the game will add more score depending on how the player ended the mission. It will add points for finishing early, having the life bar full, and the number of Megacrushes they have left at that moment.
+
+The score wil show always at the top left of the screen, near the player's character face. 
+
+### Game Over
+
+The game only finishes in two ways: the player completes the game, or it empites its life bar. In case the player dies, it will have the possibility to revive again and keep playing inserting another coin.
 
 # Controls
 The controls of the arcade version of Mercs are very simple. The game allowed multiplayer up to three people using the same machine. Each player had a set of controls composed by 1 joystick with 8 directions for moving the character, 1 button to shot and 1 button to use the *Megacrush*.
