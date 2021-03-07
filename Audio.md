@@ -49,6 +49,7 @@
 
 ### - [Boss 7](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/09%20-%20Boss%203%20(Mission%203%20Boss%2C%20Final%20Mission%20%5BLast%20Boss%5D)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
 <img src="" width=600 align=middle>
+
 # FX
 ### Gun Shots and explosions
 - [Gun Shot 1](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot1.wav)
