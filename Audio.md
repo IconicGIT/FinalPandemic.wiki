@@ -91,5 +91,5 @@
 
 ### Deaths
 - [Death01](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Death/Death.wav)
-- [Death01](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Death/Death%20(2).wav)
-- [Death01](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Death/Death%20(3).wav)
+- [Death02](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Death/Death%20(2).wav)
+- [Death03](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Death/Death%20(3).wav)
