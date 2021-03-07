@@ -1,7 +1,3 @@
-* Workflow of menus: attract player, high scores, end game, etc.
-* HUD Analysis: each area of the in-game UI explained.
-* Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
-
 # Contents
 1. [Workflow of menus](https://github.com/IconicGIT/FinalPandemic/wiki/UI#workflow-of-menus)
 
