@@ -10,7 +10,7 @@
 -[Mission 1](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/Mission/Mercs%20%5BGENESIS%20MUSIC%5D%20-%20Intro%2C%20Mission%201.ogg)
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png" width=400 align=middle>
 
-<p>&nbsp;</p>
+
 -[Mission 2](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/Mission/Mercs%20%5BGENESIS%20MUSIC%5D%20-%20%20Mission%202.ogg)
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/Logo.png" width=400 align=middle>
 
