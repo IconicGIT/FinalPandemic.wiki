@@ -32,7 +32,14 @@ The beginning of Mercs shows the White house and a helicopter that kidnaps the e
 ## Mission 1
 The mission 1 takes place in the coast of what it seems to be a jungle next to a shore. The first part of the level has many destroyable objects that block us the path, such as a buch of trees, wooden cabins and there is even an animation of a landslide. Deeper in the level it can be seen some trenches and destroyable boxes. In the end of the map, there is a bridge that conduces us to the final part of the level, where we have an encounter with an airplane that moves from left to right trying to reach us with its bullets.
 
-
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mission_1_destroyable_trees_.png" width=720 align=middle>
+<p>&nbsp;</p>
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mission_1_landslide_.png" width=720 align=middle>
+<p>&nbsp;</p>
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mission_1_trenches_.png" width=720 align=middle>
+<p>&nbsp;</p>
+<img src="http://www.ne.jp/asahi/hzk/kommander/ookami2k1b1.png" width=320 align=middle>
+<p>&nbsp;</p>
 
 The art used for the enemies is very basic, having all of them the same texture.
 
