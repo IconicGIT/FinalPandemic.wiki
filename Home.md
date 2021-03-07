@@ -31,31 +31,20 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 # About Mercs
 
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/screen01.jpg" width=550 align=middle>
-
-
+<p>&nbsp;</p>
 
 This game is inspired by the action movies of the 80’s, it is a Run and Gun game that was made by Capcom and was very appreciated by the arcade players.
 
-
-
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/bossfightscreenshot.png" width=300 align=middle>
-
-
+<p>&nbsp;</p>
 
 It contained a history and a local multiplayer, enemies, bosses, explosions, vehicles and more. 
 
-
-
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/MercsLevelVehicle.png" width=300 align=middle>
-
-
+<p>&nbsp;</p>
 
 Then we decided to replicate this masterpeace to practice as a team, Final Pandemic. 
 We hope you will enjoy it, thanks for the support.
-
-
-
-<p>&nbsp;</p>
 
 # Section Index
 
