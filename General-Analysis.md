@@ -47,6 +47,14 @@ One of the atractiver of the game was that apart of being capable of shooting a 
 <p>&nbsp;</p>
 
 # Market Positioning
+Although after a large frustrated research in the Mercs achievements and rewards we only find out few things that situate the game in a good  place in terms of qualifications in the industry.
+
+If we talk about the reviews received, magazines such as Mega and MegaTech very important at that time, gave a score of 72% and 90% to the game. 
+
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/megatech_magzine_cover.jpg" width=200 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mega_magazine_cover.jpg" width=200 align=middle>
+   
+<p>&nbsp;</p>
 
 # Technical profile
 
