@@ -5,8 +5,6 @@
 
 3. [Level art](https://github.com/IconicGIT/FinalPandemic/wiki/art#level-art)
 
-<p>&nbsp;</p>
-
 # Mood analysis
 The art of Mercs is based in pixel graphics, using colours and shapes that are associated with war and survival. These are used to be bright and followed by the character and object design and movements, makes the look of the game very arcade.
 Also we can appreciate the use of primary colours to highlight objects from each-others and avoid the confusion between objects or not seeing the bullets shoot by the enemies.
@@ -56,11 +54,27 @@ In the end, we have an encounter with another militar plane, which wapons consis
 
 ## Mission 4
 
+In mission 4 we start at the entrance of what it seems to be a mountain base. This mission is characterized by taking place not only on land, but also on water. The main colors of this stage are dirt brown and dark-greyish water, and the colors of the enemies return to green, exceptuating the Marines, which wear intense blue. Within the decorative elements we can see trees, destroyed wooden barriers and destroyable small houses.
 
+At the end of the mission the colors change to light gray for the terrain and clear blue water.
 
 ## Mission 5
+
+Here the color palette is very similar to the 2nd mission, which takes place in a city occupied by the enemies, as well as here. The mission features streets, houses and fountains. At the end of the mission the scenery changes again to a terrain full of rails where the player fights against a train as the boss, which has a color palette of bright and dark grays and browns.
+
 ## Mission 6
-## Ending
+
+The mission 6 has many scenarios. First we begin in the entrance of the enemy base, guarded by Soldiers in red and machines in bright black. Once inside, the scenario changes to a place full of machines and metallic elements of black, green, red and yellow.
+
+In the final part of the mission we enter the place where the planes prepare to take flight. In this zone there are featured a large number of details, such as decorative crates, large oil cans and machines.
+
+In the boss zone there are almost no elements. It is a small area where we move and evade the missiles coming from the boss.
+
+## Rescue
+
+In the final mission, the most part of the screen is occupied by the sprite of the boss plane, which moves slowly to the right while the player tries to stop it.
+
 ## Credits
 
+In the final scene, we can see how the main characters return in peace with a calming sunset as background. Then, the credits start to appear.
 
