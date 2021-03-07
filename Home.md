@@ -42,7 +42,7 @@ This game is inspired by the action movies of the 80’s, it is a Run and Gun ga
 It contained a history and a local multiplayer, enemies, bosses, explosions, vehicles and more. 
 
 
-<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/MercsLevelVehicle.png" width=550 align=middle>
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/MercsLevelVehicle.png" width=300 align=middle>
 
 
 Then we decided to replicate this masterpeace to practice as a team, Final Pandemic. 
