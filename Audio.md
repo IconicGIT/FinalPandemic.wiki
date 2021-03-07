@@ -32,4 +32,10 @@
 
 
 # FX
+### Gun Shots and explosions
+-
+### Collecting Items/Powerups or others
+
+###Deaths
+
 # Links
