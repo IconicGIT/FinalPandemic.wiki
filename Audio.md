@@ -29,7 +29,26 @@
 -[Mission 6](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/13%20-%20Mission%206%20(Country%20R's%20Air%20Force)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mission_6_entrance.png" width=600 align=middle>
 
+- [Boss 1](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/04%20-%20Boss%201%20(Mission%201%2C%206%20Boss)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/bossfightscreenshot.png" width=600 align=middle>
 
+- [Boss 2](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/07%20-%20Boss%202%20(Mission%202%2C%204%20Boss)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mission_2_boss.png" width=600 align=middle>
+
+- [Boss 3](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/09%20-%20Boss%203%20(Mission%203%20Boss%2C%20Final%20Mission%20%5BLast%20Boss%5D)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
+<img src="" width=600 align=middle>
+
+- [Boss 4](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/07%20-%20Boss%202%20(Mission%202%2C%204%20Boss)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mission_4_final.png" width=600 align=middle>
+
+- [Boss 5](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/12%20-%20Boss%204%20(Mission%205%20Boss)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mission_5_boss.png" width=600 align=middle>
+
+- [Boss 6](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/04%20-%20Boss%201%20(Mission%201%2C%206%20Boss)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
+<img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mission_6_boss.png" width=600 align=middle>
+
+- [Boss 7](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Music/09%20-%20Boss%203%20(Mission%203%20Boss%2C%20Final%20Mission%20%5BLast%20Boss%5D)%20-%20Mercs%20(CP%20System)%20-%20Soundtrack%20-%20Arcade.ogg)
+<img src="" width=600 align=middle>
 # FX
 ### Gun Shots and explosions
 - [Gun Shot 1](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot1.wav)
