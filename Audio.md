@@ -33,18 +33,18 @@
 
 # FX
 ### Gun Shots and explosions
--[Gun Shot 1](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot1.wav)
--[Gun Shot 2](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot02.wav)
--[Gun Shot 3](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot03.wav)
--[Gun Shot 4](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot04.wav)
--[Gun Shot 5](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot05.wav)
--[Gun Shot 6](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot06.wav)
--[Gun Shot 7](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot07.wav)
--[Gun Shot 8](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot08.wav)
--[Gun Shot 9](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot09.wav)
--[Gun Shot 10](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot10.wav)
--[Gun Shot 11](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot11.wav)
--[Gun Shot 12](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot12.wav)
+- [Gun Shot 1](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot1.wav)
+- [Gun Shot 2](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot02.wav)
+- [Gun Shot 3](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot03.wav)
+- [Gun Shot 4](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot04.wav)
+- [Gun Shot 5](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot05.wav)
+- [Gun Shot 6](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot06.wav)
+- [Gun Shot 7](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot07.wav)
+- [Gun Shot 8](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot08.wav)
+- [Gun Shot 9](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot09.wav)
+- [Gun Shot 10](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot10.wav)
+- [Gun Shot 11](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot11.wav)
+- [Gun Shot 12](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Gun%20shot/GunShot12.wav)
 
 
 
