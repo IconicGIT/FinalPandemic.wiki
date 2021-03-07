@@ -27,6 +27,39 @@ Through the game the player will be able to collect differents items that will i
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mercs_design_items.jpg" width=1200 align=middle>
 <p>&nbsp;</p>
 
+
+|Item  |   Name   | Type | Description |
+|:--------:|:--------:|:----:|:----------
+| ![Power-Up][power_up]| Power-Up| Consumable | Increases the range of the weapon until a maximum of 10 levels.|
+| ![Megacrush][megacrush]| Megacrush| Weapon | On used, it blasts a huge amount of damatge in all enemies currently in the screen. The amount of them in the game is limited.|
+| ![Assault Rifle][assault_rifle]| Assault Rifle| Weapon | The first weapon the player carries upon starting the game. A well-balanced weapon used for firing bullets rapidly.|
+| ![Shotgun][shotgun]| Shotgun | Weapon | The bullets are distributed in a wide area. The nearer the enemy is, the more bullets it will end up with.|
+| ![Flamethrower][flamethrower]| Flamethrower| Weapon | Hold the button to project a fire stream. Useful against crowds of enemies.|
+| ![Greande Launcher][grenade_launcher]| Greande Launcher| Weapon | With massive attack power, throws a grenade that damages the enemy in a wide area upon its landing.|
+| ![Vitality Gauge Up][vitality_up]| Vitality Gauge Up | Consumable | When adquiring it, it raises the player life by expanding their life bar by 8 points each pickup.|
+| ![Hamburguer][hamburguer]| Hamburguer| Score | Has a value of 500 points.|
+| ![Medal][medal]| Medal | Score  | Has a value of 1000 points.|
+| ![Spinach][spinach]| Spinach | Score | Has a value of 2000 points.|
+| ![Chicken][chicken]| Chicken| Score  | Has a value of 3000 points.|
+| ![Barbecue][Barbecue]| Barbecue | Score  | Has a value of 5000 points.|
+| ![Medicine][medicine]| Medicine | Vitality restorer | Upon consuming, restores the full life of the player.|
+| ![Crate][crate]| Crate| Destroyable Object| The items will be contained in these objects across the map.|
+
+[power_up]: http://www.arcadequartermaster.com/capcom/mercs/item_pow.png "Power-Up"
+[megacrush]: http://www.arcadequartermaster.com/capcom/mercs/item_mega.png "Megacrush"
+[assault_rifle]: http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png "Assault Rifle"
+[shotgun]: http://www.arcadequartermaster.com/capcom/mercs/gun_shot.png "Shotgun"
+[flamethrower]: http://www.arcadequartermaster.com/capcom/mercs/gun_flame.png "Flamethrower"
+[grenade_launcher]: http://www.arcadequartermaster.com/capcom/mercs/gun_grenade.png "Greande Launcher"
+[vitality_up]: http://www.arcadequartermaster.com/capcom/mercs/item_vital.png "Vitality Gauge Up"
+[hamburguer]: http://www.arcadequartermaster.com/capcom/mercs/item_burger.png "Hamburguer"
+[medal]: http://www.arcadequartermaster.com/capcom/mercs/item_medal.png "Medal"
+[spinach]: http://www.arcadequartermaster.com/capcom/mercs/item_spinach.png "Spinach"
+[chicken]: http://www.arcadequartermaster.com/capcom/mercs/item_chicken.png "Chicken"
+[barbecue]: http://www.arcadequartermaster.com/capcom/mercs/item_meat.png "Barbecue"
+[medicine]: http://www.arcadequartermaster.com/capcom/mercs/item_medkit.png "Medicine"
+[crate]: http://www.arcadequartermaster.com/capcom/mercs/item_crate.png "Crate"
+
 - When you pick up a weapon, you will automatically change to that weapon without being able to change by any other means than picking up another one of the same type.
 
 - There is a maximum of **one** item each type in each map, exeptuating the Megacrush item.
@@ -141,6 +174,8 @@ In the last mission, the player will have to prevent a plane from taking flight,
 
 ![Final Mission: Rescue](http://www.arcadequartermaster.com/capcom/mercs/mission7.png "Final Mission: Rescue")
 
+
+> **Note**: In mission 6 the Battle Tank and Armored Personnel Carrier sprites are in color grey, but we could not find images of them. However, this does not affect any other aspect other than the color.
 # Gameplay
 # Controls
 The controls of the arcade version of Mercs are very simple. The game allowed multiplayer up to three people using the same machine. Each player had a set of controls composed by 1 joystick with 8 directions for moving the character, 1 button to shot and 1 button to use the *Megacrush*.
