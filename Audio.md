@@ -63,6 +63,11 @@
 - [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/23.wav)
 - [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/25.wav)
 - [Item](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/29.wav)
+- [Alarm](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/Alarm.wav)
+- [BuildDamaged](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/Buildingdamage.wav)
+- [Other](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/PowerUp.wav)
+- [Other](https://github.com/IconicGIT/FinalPandemic/blob/main/Game%20Sounds/Other/Option.wav)
+
 ### Deaths
 
 # Links
