@@ -6,7 +6,7 @@ Final Pandemic is a group of four students coursing the first year Bachelor's de
 
 <p>&nbsp;</p>
 
-# Integrants of the team
+# Team Members
 
 <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/team_photo.JPG" width=550 align=middle>
 
