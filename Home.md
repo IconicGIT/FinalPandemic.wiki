@@ -45,6 +45,7 @@ It contained a history and a local multiplayer, enemies, bosses, explosions, veh
 
 Then we decided to replicate this masterpeace to practice as a team, Final Pandemic. 
 We hope you will enjoy it, thanks for the support.
+<p>&nbsp;</p>
 
 # Section Index
 
