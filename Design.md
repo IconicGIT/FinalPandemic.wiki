@@ -221,6 +221,4 @@ The game only finishes in two ways: the player completes the game, or it empites
 # Controls
 The controls of the arcade version of Mercs are very simple. The game allowed multiplayer up to three people using the same machine. Each player had a set of controls composed by 1 joystick with 8 directions for moving the character, 1 button to shot and 1 button to use the *Megacrush*.
 
-<p>&nbsp;</p>
-
 *Mercs Arcade Controls.*
