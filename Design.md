@@ -7,8 +7,12 @@
 
 4. [Controls](https://github.com/IconicGIT/FinalPandemic/wiki/design#controls)
 
+<p>&nbsp;</p>
+
 # Narrative Structure
 The players are members of Wolf Force, a team of secret mercenaries. They play as Joseph Gipson (player 1), Howard Powel (player 2) and Thomas Clarke (player 3). The objective of the team is to rescue an ex-president that has been kidnapped by rebels in Zutula, a dictatorial country in africa. The game has 7 levels in the original version. The last being a final boss where you fight against the HerculesPlein to finally save the ex-president.
+
+<p>&nbsp;</p>
 
 # Analysis of each level
 
@@ -109,6 +113,7 @@ Through the game the player will be able to collect differents items that will i
 [artillery]: http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png "Artillery"
 [scorpion]: http://www.arcadequartermaster.com/capcom/mercs/boss3.png "Scorpion"
 
+
 ### Mission 4
 
 |Enemy   |   Name   | Type | Description |
@@ -123,6 +128,7 @@ Through the game the player will be able to collect differents items that will i
 [marine]: http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png "Marine"
 [boat_rider]: http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png "Boat Rider"
 [battleship]: http://www.arcadequartermaster.com/capcom/mercs/boss4.png "Battleship"
+
 
 ### Mission 5
 
@@ -142,6 +148,7 @@ Through the game the player will be able to collect differents items that will i
 [armored_personnel_carrier_attack_blue]: http://www.arcadequartermaster.com/capcom/mercs/enemy_apc3.png "Blue Missile Launcher Armored Personnel Carrier"
 [landmine]: http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png "Landmine"
 [enemy_supply_line]: http://www.arcadequartermaster.com/capcom/mercs/boss5.png "Enemy Supply Line"
+
 
 ### Mission 6
 
@@ -168,6 +175,8 @@ In the last mission, the player will have to prevent a plane from taking flight,
 
 
 > **Note**: In mission 6 the Battle Tank and Armored Personnel Carrier sprites are in color grey, but we could not find images of them. However, this does not affect any other aspect other than the color.
+
+<p>&nbsp;</p>
 
 # Gameplay
 
@@ -207,10 +216,13 @@ The score wil show always at the top left of the screen, near the player's chara
 
 The game only finishes in two ways: the player completes the game, or it empites its life bar. In case the player dies, it will have the possibility to revive again and keep playing inserting another coin.
 
+<p>&nbsp;</p>
+
 # Controls
 The controls of the arcade version of Mercs are very simple. The game allowed multiplayer up to three people using the same machine. Each player had a set of controls composed by 1 joystick with 8 directions for moving the character, 1 button to shot and 1 button to use the *Megacrush*.
 
 <img src="https://www.gamesdatabase.org/Media/SYSTEM/Arcade/CP/big/Mercs_-_1990_-_Capcom.jpg" width=720 align=middle>
+
 <p>&nbsp;</p>
 
 *Mercs Arcade Controls.*
