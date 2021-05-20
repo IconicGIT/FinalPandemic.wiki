@@ -13,7 +13,7 @@
 # Genre
 Mercs is an top-down run and gun arcade game, that consists in an marked path where you are able to move freely around the four directions shooting the enemies, trying not to get reached by their weapons.
 
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mercs_cover.jpg" width=200 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/mercs_cover.jpg" width=200 align=middle>
 
 <p>&nbsp;</p>
 
@@ -24,16 +24,16 @@ Some similar games to Mercs are:
 
   The history behind the game its was about a terrorist group named The Bloody Scorpions who had kidnapped a scientist and his granddaughter Cecilia in order to obtain a powerful drug (Alpha-301) which converts normal people into superhuman soldiers.
 
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_in_game_screenshoot.png" width=300 align=middle>
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/shock_troopers_cover.jpg" width=156 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/shock_troopers_in_game_screenshoot.png" width=300 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/shock_troopers_cover.jpg" width=156 align=middle>
 
 <p>&nbsp;</p>
 
 * Caliber .50 is a gun and run shooter arcade game developed and launched by SETA Corporation in 1989. Available to play in the Sega Genesis the player had to control a USA air force pilot who was taken as prisioner in consequence of the Vietnam war (1972).
 One of the atractiver of the game was that apart of being capable of shooting a gun and throwing granades you were able to command planes too.
 
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/caliber_50_in_game_screenshoot.png" width=200 align=middle>
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/caliber_50_cover.jpg" width=244 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/caliber_50_in_game_screenshoot.png" width=200 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/caliber_50_cover.jpg" width=244 align=middle>
 <p>&nbsp;</p>
 
 * Bloody Wolf developed by Data East was a run and gun arcade game launched the year 1988 available to play in arcade marchines.
@@ -41,8 +41,8 @@ One of the atractiver of the game was that apart of being capable of shooting a 
 
   The narrative of the game consisted in the missions of two commanders of the Bloody Wolfs special forces called Snake and Eagle. Missions such as rescuing allies among them the same president.
 
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/bloody_wolf_in_game_screenshoot.jpg" width=300 align=middle>
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/bloody_wolf_cover.png" width=156 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/bloody_wolf_in_game_screenshoot.jpg" width=300 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/bloody_wolf_cover.png" width=156 align=middle>
 
 <p>&nbsp;</p>
 
@@ -53,11 +53,11 @@ If we talk about the reviews received, magazines such as Mega and MegaTech very 
 
 Mercs also received the Hyper Game reward given by the magazine Mega Tech. 
 
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/megatech_magzine_cover.jpg" width=200 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/megatech_magzine_cover.jpg" width=200 align=middle>
 
 Mega Tech magazine cover
 
-  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Wiki%20Images/mega_magazine_cover.jpg" width=200 align=middle>
+  <img src="https://github.com/IconicGIT/FinalPandemic/blob/main/Images/mega_magazine_cover.jpg" width=200 align=middle>
    
 Mega magazine cover
 
