@@ -1,6 +1,6 @@
 Navigation Bar
 ***
-1. [Home](https://github.com/IconicGIT/FinalPandemic/wiki/Home)
+1. [Welcome Page](https://github.com/IconicGIT/FinalPandemic/wiki/Welcome-Page)
 
 2. [General Analysis](https://github.com/IconicGIT/FinalPandemic/wiki/General-Analysis)
 
